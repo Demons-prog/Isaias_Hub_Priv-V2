@@ -555,10 +555,6 @@ local function PosOf(inst)
         local pp = inst.PrimaryPart or inst:FindFirstChildWhichIsA("BasePart", true)
         return pp and pp.Position or nil
     end
-    if inst:IsA("Model") then
-        local pp = inst.PrimaryPart or inst:FindFirstChildWhichIsA("BasePart", true)
-        return pp and pp.Position or nil
-    end
     return nil
 end
 
