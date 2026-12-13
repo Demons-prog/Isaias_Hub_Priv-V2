@@ -836,7 +836,6 @@ local function StartChristmas()
         end
         christmasThread = nil
     end)
-      end
       -- === BARRAS DE VIDA (jugadores, no bosses) ===
 local healthGui = Instance.new("ScreenGui")
 healthGui.Name = "IsaiasHealthBars"
