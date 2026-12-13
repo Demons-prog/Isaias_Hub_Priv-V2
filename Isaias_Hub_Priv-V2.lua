@@ -550,7 +550,6 @@ local function PosOf(inst)
     if inst:IsA("BasePart") then return inst.Position end
     if inst:IsA("Attachment") then return inst.WorldPosition end
     if inst:IsA("Model") then
-        local ok, cf = pcall(function() return inst:GetP    if inst:IsA("Model") then
         local ok, cf = pcall(function() return inst:GetPivot() end)
         if ok and cf then return cf.Position end
         local pp = inst.PrimaryPart or inst:FindFirstChildWhichIsA("BasePart", true)
